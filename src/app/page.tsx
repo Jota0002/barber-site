@@ -3,7 +3,6 @@ import Hero from "@/components/sections/Hero";
 import About from "@/components/sections/About";
 import Parallax from "@/components/sections/Parallax";
 import StoryShowcase from "@/components/sections/StoryShowcase";
-import WorldCupCallout from "@/components/sections/WorldCupCallout";
 import NeonCallout from "@/components/sections/NeonCallout";
 import AppScreens from "@/components/sections/AppScreens";
 import TrialCallout from "@/components/sections/TrialCallout";
@@ -19,7 +18,6 @@ export default function Home() {
       <About />
       <Parallax />
       <StoryShowcase />
-      <WorldCupCallout />
       <NeonCallout />
       <AppScreens />
       <TrialCallout />
