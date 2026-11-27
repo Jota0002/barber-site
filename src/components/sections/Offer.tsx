@@ -74,7 +74,7 @@ export default function Offer() {
           R$ 167,00
         </span>
         <span className="text-5xl font-extrabold text-yellow-400">
-          R$ 87,00
+          R$ 29,00
         </span>
       </motion.div>
 
@@ -86,7 +86,7 @@ export default function Offer() {
         className="relative mx-auto mt-4 inline-block overflow-hidden rounded-lg border border-yellow-400/70 bg-zinc-800 px-5 py-2.5 shadow-[0_0_12px_rgba(250,204,21,0.35)]"
       >
         <p className="relative z-10 text-sm sm:text-base font-extrabold uppercase text-white">
-          Valor ÚNICO! Não é mensalidade! Vitalício pra sempre!
+          465% mais economia do que mandar fazer todos os nossos vídeos com IA
         </p>
 
         <motion.span
