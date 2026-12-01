@@ -14,7 +14,7 @@ const faqs = [
   },
   {
     q: "Vou receber conteúdos até quando?",
-    a: "Agora é vitalício! Você não paga mais nada por isso. Conteúdos novos e exclusivos pra sempre, sem mensalidade. Início, meio e fim de semana, feriado, datas comemorativas, divulgação de serviços e muito mais.",
+    a: "Nossa equipe envia novos modelos animados toda semana desde 2022, já são 5 anos comprometidos em abastecer todos os nossos barbeiros. Início, meio e fim de semana, feriado, datas comemorativas, divulgação de serviços e muito mais.",
   },
   {
     q: "O que está esperando por mim?",

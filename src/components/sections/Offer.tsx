@@ -6,7 +6,7 @@ const incluso = [
   { text: "250 novos modelos todos os meses", ok: true },
   { text: "Para quem trabalha por Ordem de Chegada, Agendamentos ou Assinatura", ok: true },
   { text: "Agenda ilimitada para cadastrar quantos barbeiros e serviços você quiser.", ok: true },
-  { text: "Acesso Vitalício! Não é mais apenas 12 meses.", ok: true },
+  { text: "Modelos com IA que aumentam em 62% + alcance", ok: true },
   { text: "Suporte de segunda à sábado", ok: true },
   { text: "Para todos os tamanhos de Barbearia", ok: true },
   { text: "Ideal para mesclar e chamar mais atenção nos Stories e Reels", ok: true },
