@@ -1,5 +1,6 @@
 import SiteHeader from "@/components/SiteHeader";
 import Hero from "@/components/sections/Hero";
+import BirthdayCallout from "@/components/sections/BirthdayCallout";
 import About from "@/components/sections/About";
 import Parallax from "@/components/sections/Parallax";
 import StoryShowcase from "@/components/sections/StoryShowcase";
@@ -15,6 +16,7 @@ export default function Home() {
     <main className="flex flex-1 flex-col">
       <SiteHeader />
       <Hero />
+      <BirthdayCallout />
       <About />
       <Parallax />
       <StoryShowcase />
